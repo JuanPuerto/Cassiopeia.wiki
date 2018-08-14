@@ -1,1 +1,1 @@
-Constelación ubicada en el hemisferio norte cerca a Andromeda, la cual se compone de 51 estrellas; de estas, la más brillante es Schedar que es una gigante naranja. Por otra parte, su nombre proviene de una antigua reina de Etiopía.
+Cassiopeia es una constelación ubicada en el hemisferio norte cerca a Andromeda, la cual se compone de 51 estrellas; de estas, la más brillante es Schedar que es una gigante naranja. Por otra parte, su nombre proviene de una antigua reina de Etiopía.
